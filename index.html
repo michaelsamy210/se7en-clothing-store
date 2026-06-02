@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SE7EN — Premium Streetwear</title>
+  <meta name="description" content="SE7EN — Ultra-premium cinematic streetwear. Defined by darkness. Worn by few." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400&family=Bebas+Neue&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- PRELOADER -->
+  <div id="preloader">
+    <div class="preloader-inner">
+      <div class="preloader-logo">
+        <span class="preloader-s">S</span><span class="preloader-e1">E</span><span class="preloader-seven">7</span><span class="preloader-e2">E</span><span class="preloader-n">N</span>
+      </div>
+      <div class="preloader-bar-wrap">
+        <div class="preloader-bar"></div>
+      </div>
+      <p class="preloader-tagline">DEFINING THE DARKNESS</p>
+    </div>
+  </div>
+
+  <!-- MOUSE GLOW -->
+  <div id="mouse-glow"></div>
+
+  <!-- TOP BAR -->
+  <div id="top-bar">
+    <span>DESIGNED &amp; DEVELOPED BY MICHAEL SAMY &nbsp;|&nbsp; <a href="tel:+201122176987">01122176987</a></span>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo">
+        SE<span class="logo-seven">7</span>EN
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#shop" class="nav-link">Shop</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#policies" class="nav-link">Policies</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="cart-btn" id="cart-btn" aria-label="Open Cart">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/>
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <path d="M16 10a4 4 0 01-8 0"/>
+          </svg>
+          <span class="cart-count" id="cart-count">0</span>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- MOBILE NAV OVERLAY -->
+  <div class="mobile-nav-overlay" id="mobile-nav-overlay">
+    <button class="mobile-nav-close" id="mobile-nav-close">✕</button>
+    <ul class="mobile-nav-links">
+      <li><a href="#home" class="mobile-nav-link">Home</a></li>
+      <li><a href="#shop" class="mobile-nav-link">Shop</a></li>
+      <li><a href="#about" class="mobile-nav-link">About</a></li>
+      <li><a href="#policies" class="mobile-nav-link">Policies</a></li>
+      <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO SECTION -->
+  <section id="home" class="hero-section">
+    <div class="hero-video-wrap">
+      <video autoplay muted loop playsinline id="hero-video">
+        <source src="https://www.w3schools.com/howto/rain.mp4" type="video/mp4" />
+      </video>
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">COLLECTION 2025 — DROP I</p>
+      <h1 class="hero-title">
+        <span class="hero-title-line">WEAR</span>
+        <span class="hero-title-line accent">THE</span>
+        <span class="hero-title-line">DARK</span>
+      </h1>
+      <p class="hero-sub">Ultra-premium cinematic streetwear.<br>Defined by darkness. Worn by few.</p>
+      <div class="hero-ctas">
+        <a href="#shop" class="btn-primary">SHOP THE DROP</a>
+        <a href="#about" class="btn-ghost">OUR STORY</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>SCROLL</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- MARQUEE STRIP -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>SE7EN STREETWEAR</span>
+      <span class="mx">✦</span>
+      <span>DROP 2025</span>
+      <span class="mx">✦</span>
+      <span>PREMIUM QUALITY</span>
+      <span class="mx">✦</span>
+      <span>LIMITED EDITION</span>
+      <span class="mx">✦</span>
+      <span>EGYPT EXCLUSIVE</span>
+      <span class="mx">✦</span>
+      <span>SE7EN STREETWEAR</span>
+      <span class="mx">✦</span>
+      <span>DROP 2025</span>
+      <span class="mx">✦</span>
+      <span>PREMIUM QUALITY</span>
+      <span class="mx">✦</span>
+      <span>LIMITED EDITION</span>
+      <span class="mx">✦</span>
+      <span>EGYPT EXCLUSIVE</span>
+      <span class="mx">✦</span>
+    </div>
+  </div>
+
+  <!-- SHOP SECTION -->
+  <section id="shop" class="shop-section">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">LATEST DROPS</p>
+        <h2 class="section-title">THE COLLECTION</h2>
+        <p class="section-sub">Each piece is a statement. Each drop is an event.</p>
+      </div>
+
+      <!-- FILTERS -->
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">ALL</button>
+        <button class="filter-btn" data-filter="hoodies">HOODIES</button>
+        <button class="filter-btn" data-filter="tees">TEES</button>
+        <button class="filter-btn" data-filter="pants">PANTS</button>
+      </div>
+
+      <!-- PRODUCT GRID -->
+      <div class="product-grid" id="product-grid">
+
+        <!-- PRODUCT 1 -->
+        <div class="product-card" data-category="hoodies" data-tilt>
+          <div class="product-img-wrap">
+            <div class="product-badge">NEW</div>
+            <img src="https://images.unsplash.com/photo-1556821840-3a63f15732ce?w=600&q=80" alt="Shadow Oversize Hoodie" loading="lazy" />
+            <div class="product-img-overlay">
+              <button class="quick-add-btn" data-product="0">QUICK ADD</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-meta">
+              <h3 class="product-name">Shadow Oversize Hoodie</h3>
+              <span class="product-price">EGP 1,299</span>
+            </div>
+            <p class="product-desc">400GSM heavyweight fleece. Dropped shoulders. Washed black finish.</p>
+            <div class="product-variants">
+              <div class="variant-group">
+                <label>Size</label>
+                <select class="variant-select size-select">
+                  <option value="S">S</option>
+                  <option value="M" selected>M</option>
+                  <option value="L">L</option>
+                  <option value="XL">XL</option>
+                </select>
+              </div>
+              <div class="variant-group">
+                <label>Color</label>
+                <select class="variant-select color-select">
+                  <option value="Washed Black">Washed Black</option>
+                  <option value="Charcoal">Charcoal</option>
+                  <option value="Ash Grey">Ash Grey</option>
+                </select>
+              </div>
+            </div>
+            <button class="add-to-cart-btn" data-id="1" data-name="Shadow Oversize Hoodie" data-price="1299">ADD TO CART</button>
+          </div>
+        </div>
+
+        <!-- PRODUCT 2 -->
+        <div class="product-card" data-category="tees" data-tilt>
+          <div class="product-img-wrap">
+            <div class="product-badge">DROP I</div>
+            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600&q=80" alt="7 Void Graphic Tee" loading="lazy" />
+            <div class="product-img-overlay">
+              <button class="quick-add-btn" data-product="1">QUICK ADD</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-meta">
+              <h3 class="product-name">7 Void Graphic Tee</h3>
+              <span class="product-price">EGP 649</span>
+            </div>
+            <p class="product-desc">220GSM combed cotton. Screen-printed void graphic. Boxy cut.</p>
+            <div class="product-variants">
+              <div class="variant-group">
+                <label>Size</label>
+                <select class="variant-select size-select">
+                  <option value="S">S</option>
+                  <option value="M" selected>M</option>
+                  <option value="L">L</option>
+                  <option value="XL">XL</option>
+                </select>
+              </div>
+              <div class="variant-group">
+                <label>Color</label>
+                <select class="variant-select color-select">
+                  <option value="Jet Black">Jet Black</option>
+                  <option value="Vintage White">Vintage White</option>
+                  <option value="Slate">Slate</option>
+                </select>
+              </div>
+            </div>
+            <button class="add-to-cart-btn" data-id="2" data-name="7 Void Graphic Tee" data-price="649">ADD TO CART</button>
+          </div>
+        </div>
+
+        <!-- PRODUCT 3 -->
+        <div class="product-card" data-category="pants" data-tilt>
+          <div class="product-img-wrap">
+            <div class="product-badge">SOLD OUT SOON</div>
+            <img src="https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=600&q=80" alt="Phantom Cargo Pants" loading="lazy" />
+            <div class="product-img-overlay">
+              <button class="quick-add-btn" data-product="2">QUICK ADD</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-meta">
+              <h3 class="product-name">Phantom Cargo Pants</h3>
+              <span class="product-price">EGP 1,599</span>
+            </div>
+            <p class="product-desc">Ripstop nylon. 8-pocket utility cargo. Adjustable ankle cuffs.</p>
+            <div class="product-variants">
+              <div class="variant-group">
+                <label>Size</label>
+                <select class="variant-select size-select">
+                  <option value="S">S</option>
+                  <option value="M" selected>M</option>
+                  <option value="L">L</option>
+                  <option value="XL">XL</option>
+                </select>
+              </div>
+              <div class="variant-group">
+                <label>Color</label>
+                <select class="variant-select color-select">
+                  <option value="All Black">All Black</option>
+                  <option value="Military Olive">Military Olive</option>
+                  <option value="Stone">Stone</option>
+                </select>
+              </div>
+            </div>
+            <button class="add-to-cart-btn" data-id="3" data-name="Phantom Cargo Pants" data-price="1599">ADD TO CART</button>
+          </div>
+        </div>
+
+        <!-- PRODUCT 4 -->
+        <div class="product-card" data-category="hoodies" data-tilt>
+          <div class="product-img-wrap">
+            <div class="product-badge">EXCLUSIVE</div>
+            <img src="https://images.unsplash.com/photo-1578768079052-aa76e52ff62e?w=600&q=80" alt="Eclipse Zip Hoodie" loading="lazy" />
+            <div class="product-img-overlay">
+              <button class="quick-add-btn" data-product="3">QUICK ADD</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-meta">
+              <h3 class="product-name">Eclipse Zip Hoodie</h3>
+              <span class="product-price">EGP 1,499</span>
+            </div>
+            <p class="product-desc">Full-zip brushed fleece. Dual front pockets. Tonal logo embroidery.</p>
+            <div class="product-variants">
+              <div class="variant-group">
+                <label>Size</label>
+                <select class="variant-select size-select">
+                  <option value="S">S</option>
+                  <option value="M" selected>M</option>
+                  <option value="L">L</option>
+                  <option value="XL">XL</option>
+                </select>
+              </div>
+              <div class="variant-group">
+                <label>Color</label>
+                <select class="variant-select color-select">
+                  <option value="Midnight Black">Midnight Black</option>
+                  <option value="Phantom Grey">Phantom Grey</option>
+                </select>
+              </div>
+            </div>
+            <button class="add-to-cart-btn" data-id="4" data-name="Eclipse Zip Hoodie" data-price="1499">ADD TO CART</button>
+          </div>
+        </div>
+
+        <!-- PRODUCT 5 -->
+        <div class="product-card" data-category="tees" data-tilt>
+          <div class="product-img-wrap">
+            <div class="product-badge">NEW</div>
+            <img src="https://images.unsplash.com/photo-1503341504253-dff4815485f1?w=600&q=80" alt="Abyss Oversized Tee" loading="lazy" />
+            <div class="product-img-overlay">
+              <button class="quick-add-btn" data-product="4">QUICK ADD</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-meta">
+              <h3 class="product-name">Abyss Oversized Tee</h3>
+              <span class="product-price">EGP 749</span>
+            </div>
+            <p class="product-desc">Heavyweight 240GSM. Distressed acid wash. Raw hemline details.</p>
+            <div class="product-variants">
+              <div class="variant-group">
+                <label>Size</label>
+                <select class="variant-select size-select">
+                  <option value="S">S</option>
+                  <option value="M" selected>M</option>
+                  <option value="L">L</option>
+                  <option value="XL">XL</option>
+                </select>
+              </div>
+              <div class="variant-group">
+                <label>Color</label>
+                <select class="variant-select color-select">
+                  <option value="Acid Black">Acid Black</option>
+                  <option value="Washed Grey">Washed Grey</option>
+                  <option value="Bone">Bone</option>
+                </select>
+              </div>
+            </div>
+            <button class="add-to-cart-btn" data-id="5" data-name="Abyss Oversized Tee" data-price="749">ADD TO CART</button>
+          </div>
+        </div>
+
+        <!-- PRODUCT 6 -->
+        <div class="product-card" data-category="pants" data-tilt>
+          <div class="product-img-wrap">
+            <div class="product-badge">DROP I</div>
+            <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?w=600&q=80" alt="Void Track Pants" loading="lazy" />
+            <div class="product-img-overlay">
+              <button class="quick-add-btn" data-product="5">QUICK ADD</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-meta">
+              <h3 class="product-name">Void Track Pants</h3>
+              <span class="product-price">EGP 1,099</span>
+            </div>
+            <p class="product-desc">Athletic knit construction. Tapered leg. Side logo tape detail.</p>
+            <div class="product-variants">
+              <div class="variant-group">
+                <label>Size</label>
+                <select class="variant-select size-select">
+                  <option value="S">S</option>
+                  <option value="M" selected>M</option>
+                  <option value="L">L</option>
+                  <option value="XL">XL</option>
+                </select>
+              </div>
+              <div class="variant-group">
+                <label>Color</label>
+                <select class="variant-select color-select">
+                  <option value="Jet Black">Jet Black</option>
+                  <option value="Charcoal">Charcoal</option>
+                  <option value="Navy">Navy</option>
+                </select>
+              </div>
+            </div>
+            <button class="add-to-cart-btn" data-id="6" data-name="Void Track Pants" data-price="1099">ADD TO CART</button>
+          </div>
+        </div>
+
+        <!-- PRODUCT 7 -->
+        <div class="product-card" data-category="hoodies" data-tilt>
+          <div class="product-img-wrap">
+            <div class="product-badge">LIMITED</div>
+            <img src="https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=600&q=80" alt="Obsidian Pullover" loading="lazy" />
+            <div class="product-img-overlay">
+              <button class="quick-add-btn" data-product="6">QUICK ADD</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-meta">
+              <h3 class="product-name">Obsidian Pullover</h3>
+              <span class="product-price">EGP 1,349</span>
+            </div>
+            <p class="product-desc">Brushed interior. Relaxed fit. Ribbed cuffs and hem. SE7EN chest logo.</p>
+            <div class="product-variants">
+              <div class="variant-group">
+                <label>Size</label>
+                <select class="variant-select size-select">
+                  <option value="S">S</option>
+                  <option value="M" selected>M</option>
+                  <option value="L">L</option>
+                  <option value="XL">XL</option>
+                </select>
+              </div>
+              <div class="variant-group">
+                <label>Color</label>
+                <select class="variant-select color-select">
+                  <option value="Pure Black">Pure Black</option>
+                  <option value="Dark Mauve">Dark Mauve</option>
+                </select>
+              </div>
+            </div>
+            <button class="add-to-cart-btn" data-id="7" data-name="Obsidian Pullover" data-price="1349">ADD TO CART</button>
+          </div>
+        </div>
+
+        <!-- PRODUCT 8 -->
+        <div class="product-card" data-category="tees" data-tilt>
+          <div class="product-img-wrap">
+            <div class="product-badge">NEW</div>
+            <img src="https://images.unsplash.com/photo-1586790170083-2f9ceadc732d?w=600&q=80" alt="Cipher Logo Tee" loading="lazy" />
+            <div class="product-img-overlay">
+              <button class="quick-add-btn" data-product="7">QUICK ADD</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-meta">
+              <h3 class="product-name">Cipher Logo Tee</h3>
+              <span class="product-price">EGP 599</span>
+            </div>
+            <p class="product-desc">200GSM ringspun cotton. Clean tonal chest print. Relaxed fit.</p>
+            <div class="product-variants">
+              <div class="variant-group">
+                <label>Size</label>
+                <select class="variant-select size-select">
+                  <option value="S">S</option>
+                  <option value="M" selected>M</option>
+                  <option value="L">L</option>
+                  <option value="XL">XL</option>
+                </select>
+              </div>
+              <div class="variant-group">
+                <label>Color</label>
+                <select class="variant-select color-select">
+                  <option value="Black">Black</option>
+                  <option value="White">White</option>
+                  <option value="Forest">Forest</option>
+                </select>
+              </div>
+            </div>
+            <button class="add-to-cart-btn" data-id="8" data-name="Cipher Logo Tee" data-price="599">ADD TO CART</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about" class="about-section">
+    <div class="about-grid">
+      <div class="about-visual">
+        <div class="about-img-frame">
+          <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=800&q=80" alt="SE7EN Brand Story" />
+          <div class="about-img-accent"></div>
+        </div>
+        <div class="about-stat-block">
+          <div class="about-stat"><span class="stat-num">7</span><span class="stat-label">Collections</span></div>
+          <div class="about-stat"><span class="stat-num">2K+</span><span class="stat-label">Pieces Sold</span></div>
+          <div class="about-stat"><span class="stat-num">100%</span><span class="stat-label">Premium</span></div>
+        </div>
+      </div>
+      <div class="about-content">
+        <p class="section-eyebrow">THE STORY</p>
+        <h2 class="section-title">BORN FROM<br>DARKNESS</h2>
+        <p class="about-text">SE7EN was forged in 2021 in Cairo's underground creative scene. What started as a rebellious act of self-expression became Egypt's most sought-after premium streetwear label.</p>
+        <p class="about-text">We don't follow trends — we end them. Every piece in the SE7EN catalog is designed with architectural precision and constructed with materials reserved for the upper tier of global fashion.</p>
+        <p class="about-text">The number 7 is more than a brand name. It's a symbol of completion, of perfection, of the seventh sense — the one that tells you when something is undeniably right.</p>
+        <div class="about-pillars">
+          <div class="pillar">
+            <span class="pillar-icon">◈</span>
+            <div>
+              <strong>Premium Materials</strong>
+              <p>Heavyweight fabrics. No compromises.</p>
+            </div>
+          </div>
+          <div class="pillar">
+            <span class="pillar-icon">◈</span>
+            <div>
+              <strong>Limited Runs</strong>
+              <p>Every drop is final. Once it's gone, it's gone.</p>
+            </div>
+          </div>
+          <div class="pillar">
+            <span class="pillar-icon">◈</span>
+            <div>
+              <strong>Unapologetic Identity</strong>
+              <p>Designed for those who walk their own path.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- POLICIES SECTION -->
+  <section id="policies" class="policies-section">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">TRANSPARENCY</p>
+        <h2 class="section-title">OUR POLICIES</h2>
+      </div>
+      <div class="policies-grid">
+        <div class="policy-card">
+          <div class="policy-icon">📦</div>
+          <h3>Shipping</h3>
+          <p>Orders are processed within 1–2 business days. Delivery across Egypt takes 2–5 business days depending on your governorate. Shipping fees are calculated at checkout based on destination.</p>
+        </div>
+        <div class="policy-card">
+          <div class="policy-icon">🔄</div>
+          <h3>Returns & Exchanges</h3>
+          <p>We accept returns within 7 days of delivery for unused, unwashed items in original condition with tags attached. Exchange requests are handled via WhatsApp. Sale items are final sale.</p>
+        </div>
+        <div class="policy-card">
+          <div class="policy-icon">🔒</div>
+          <h3>Privacy & Data</h3>
+          <p>We respect your privacy. Order information is used solely for fulfillment and is never shared with third parties. WhatsApp order data is processed confidentially and deleted after delivery.</p>
+        </div>
+        <div class="policy-card">
+          <div class="policy-icon">✅</div>
+          <h3>Authenticity</h3>
+          <p>Every SE7EN piece comes with an authenticity tag sewn into the garment. We do not wholesale or authorize third-party sellers. If it doesn't come from us, it isn't SE7EN.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="contact-section">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">GET IN TOUCH</p>
+        <h2 class="section-title">CONTACT</h2>
+        <p class="section-sub">We're real people behind a real brand. Reach out anytime.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-item">
+            <span class="contact-label">WHATSAPP</span>
+            <a href="https://wa.me/201122176987" target="_blank" rel="noopener" class="contact-link">+20 112 217 6987</a>
+          </div>
+          <div class="contact-item">
+            <span class="contact-label">INSTAGRAM</span>
+            <a href="#" class="contact-link">@SE7EN.EGY</a>
+          </div>
+          <div class="contact-item">
+            <span class="contact-label">EMAIL</span>
+            <a href="mailto:hello@se7en.egy" class="contact-link">hello@se7en.egy</a>
+          </div>
+          <div class="contact-item">
+            <span class="contact-label">HOURS</span>
+            <span class="contact-value">SAT–THU: 10AM – 10PM</span>
+          </div>
+        </div>
+        <div class="contact-form-wrap">
+          <div class="contact-form">
+            <input type="text" placeholder="Your Name" class="form-input" />
+            <input type="text" placeholder="WhatsApp Number" class="form-input" />
+            <textarea placeholder="Your Message" class="form-input form-textarea" rows="5"></textarea>
+            <button class="btn-primary form-submit" id="form-submit-btn">SEND MESSAGE</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">SE<span class="logo-seven">7</span>EN</div>
+      <p class="footer-tagline">DEFINING THE DARKNESS — CAIRO, EGYPT</p>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#shop">Shop</a>
+        <a href="#about">About</a>
+        <a href="#policies">Policies</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <p class="footer-credit">Designed &amp; Developed by <strong>Michael Samy</strong> · <a href="tel:+201122176987">01122176987</a></p>
+      <p class="footer-copy">© 2025 SE7EN. All rights reserved. Cairo, Egypt.</p>
+    </div>
+  </footer>
+
+  <!-- CART DRAWER -->
+  <div class="cart-overlay" id="cart-overlay"></div>
+  <aside class="cart-drawer" id="cart-drawer">
+    <div class="cart-header">
+      <h2>YOUR CART</h2>
+      <button class="cart-close" id="cart-close">✕</button>
+    </div>
+
+    <div class="cart-body" id="cart-body">
+      <div class="cart-empty" id="cart-empty">
+        <div class="cart-empty-icon">🛒</div>
+        <p>Your cart is empty.</p>
+        <a href="#shop" class="btn-primary" id="cart-shop-link">SHOP NOW</a>
+      </div>
+      <div class="cart-items" id="cart-items"></div>
+    </div>
+
+    <div class="cart-footer" id="cart-footer" style="display:none;">
+      <!-- Shipping -->
+      <div class="cart-field-group">
+        <label class="cart-label">SHIPPING DESTINATION</label>
+        <select class="cart-select" id="shipping-select">
+          <option value="" data-fee="0">Select Region…</option>
+          <option value="Cairo" data-fee="45">Cairo — EGP 45</option>
+          <option value="Giza" data-fee="45">Giza — EGP 45</option>
+          <option value="Alexandria" data-fee="65">Alexandria — EGP 65</option>
+          <option value="Delta" data-fee="75">Delta Region — EGP 75</option>
+          <option value="Upper Egypt" data-fee="90">Upper Egypt — EGP 90</option>
+        </select>
+      </div>
+
+      <!-- Coupon -->
+      <div class="cart-field-group coupon-group">
+        <label class="cart-label">PROMO CODE</label>
+        <div class="coupon-input-wrap">
+          <input type="text" id="coupon-input" class="cart-input" placeholder="Enter code (e.g. SE7EN10)" />
+          <button class="coupon-apply-btn" id="coupon-apply-btn">APPLY</button>
+        </div>
+        <span class="coupon-msg" id="coupon-msg"></span>
+      </div>
+
+      <!-- Payment -->
+      <div class="cart-field-group">
+        <label class="cart-label">PAYMENT METHOD</label>
+        <select class="cart-select" id="payment-select">
+          <option value="Cash on Delivery (COD)">Cash on Delivery (COD)</option>
+          <option value="Card / Wallet">Card / Wallet</option>
+        </select>
+      </div>
+
+      <!-- Totals -->
+      <div class="cart-totals">
+        <div class="cart-total-row">
+          <span>Subtotal</span>
+          <span id="subtotal-display">EGP 0</span>
+        </div>
+        <div class="cart-total-row discount-row" id="discount-row" style="display:none;">
+          <span>Discount (10%)</span>
+          <span id="discount-display" class="accent-text">— EGP 0</span>
+        </div>
+        <div class="cart-total-row">
+          <span>Shipping</span>
+          <span id="shipping-display">EGP 0</span>
+        </div>
+        <div class="cart-total-row grand-total-row">
+          <span>TOTAL</span>
+          <span id="grand-total-display">EGP 0</span>
+        </div>
+      </div>
+
+      <button class="checkout-btn" id="checkout-btn">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 6.628 5.373 12 12 12s12-5.372 12-12c0-6.627-5.373-12-12-12zm0 22C6.486 22 2 17.514 2 12S6.486 2 12 2s10 4.486 10 10-4.486 10-10 10z"/></svg>
+        ORDER VIA WHATSAPP
+      </button>
+    </div>
+  </aside>
+
+  <!-- TOAST NOTIFICATION -->
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
